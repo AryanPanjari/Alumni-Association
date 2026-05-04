@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="event.css">
+</head>
+<body>
+
+
+  <section class="hero">
+    <div class="drips">
+      <div class="drip"></div><div class="drip"></div><div class="drip"></div>
+      <div class="drip"></div><div class="drip"></div><div class="drip"></div>
+      <div class="drip"></div><div class="drip"></div>
+    </div>
+    <img class="hero-img" src="data:image/jpeg;base64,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" alt="Events">
+    <h1 class="hero-title">EVENTS</h1>
+  </section>
+
+
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ &nbsp;</span>
+    </div>
+    <div class="ticker reverse">
+      <span>DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ DANGER ⚠ &nbsp;</span>
+    </div>
+  </div>
+
+
+  <div class="section-header" style="padding-top:100px;">
+    <h2>UPCOMING</h2>
+    <span class="year-tag" style="color:var(--yellow);border-color:var(--yellow);">SOON</span>
+  </div>
+
+  <div class="upcoming-list">
+    <div class="upcoming-item">
+      <div class="upcoming-date">
+        <span class="up-day">28</span>
+        <span class="up-month">MAR</span>
+        <span class="up-year">2026</span>
+      </div>
+      <div class="upcoming-bar"></div>
+      <div class="upcoming-info">
+        <h3 class="up-title">SIGNAL BREAK</h3>
+        <p class="up-meta">Mumbai, India &nbsp;·&nbsp; Warehouse District</p>
+        <p class="up-desc">A raw industrial rave blending noise, techno, and kinetic light — one night only.</p>
+      </div>
+      <div class="upcoming-badge">SELLING FAST</div>
+      <a href="#" class="up-btn">GET TICKETS</a>
+    </div>
+    <div class="upcoming-item">
+      <div class="upcoming-date">
+        <span class="up-day">12</span>
+        <span class="up-month">APR</span>
+        <span class="up-year">2026</span>
+      </div>
+      <div class="upcoming-bar"></div>
+      <div class="upcoming-info">
+        <h3 class="up-title">DEAD FREQUENCY</h3>
+        <p class="up-meta">Mumbai, India &nbsp;·&nbsp; Warehouse District</p>
+        <p class="up-desc">Headlining acts from the underground — a six-hour descent into bass and dark ambient.</p>
+      </div>
+      <div class="upcoming-badge upcoming-badge--blue">LIMITED</div>
+      <a href="#" class="up-btn">GET TICKETS</a>
+    </div>
+    <div class="upcoming-item">
+      <div class="upcoming-date">
+        <span class="up-day">03</span>
+        <span class="up-month">MAY</span>
+        <span class="up-year">2026</span>
+      </div>
+      <div class="upcoming-bar"></div>
+      <div class="upcoming-info">
+        <h3 class="up-title">PHANTOM GRID</h3>
+        <p class="up-meta">Mumbai, India &nbsp;·&nbsp; Warehouse District</p>
+        <p class="up-desc">Interactive digital art meets live performance across five interconnected zones.</p>
+      </div>
+      <div class="upcoming-badge upcoming-badge--green">OPEN</div>
+      <a href="#" class="up-btn">GET TICKETS</a>
+    </div>
+    <div class="upcoming-item">
+      <div class="upcoming-date">
+        <span class="up-day">21</span>
+        <span class="up-month">JUN</span>
+        <span class="up-year">2026</span>
+      </div>
+      <div class="upcoming-bar"></div>
+      <div class="upcoming-info">
+        <h3 class="up-title">SOLSTICE RIFT</h3>
+        <p class="up-meta">Mumbai, India &nbsp;·&nbsp; Printworks</p>
+        <p class="up-desc">Celebrating the longest day with 12 hours of immersive sound and visual art at dusk.</p>
+      </div>
+      <div class="upcoming-badge">SELLING FAST</div>
+      <a href="#" class="up-btn">GET TICKETS</a>
+    </div>
+  </div>
+
+  <!-- PAST EVENTS 2021 -->
+  <div class="section-header" style="padding-top:80px;">
+    <h2>PAST EVENTS</h2>
+    <span class="year-tag">2020-2021</span>
+  </div>
+
+  <div class="year-divider">
+    <span class="yr">2021</span>
+    <div class="line"></div>
+  </div>
+
+  <div class="events-grid">
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">01</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year">April 2021</div>
+          
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">02</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year">April 2021</div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">03</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year"> April 2021</div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- PAST EVENTS 202 -->
+  <div class="year-divider">
+    <span class="yr">2020</span>
+    <div class="line"></div>
+  </div>
+
+  <div class="events-grid">
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">04</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year">September 2020</div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">05</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year">May 2020</div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    <div class="event-card">
+      <div class="card-accent"></div>
+      <div class="card-number">06</div>
+      <img src="" alt="Event Image" class="card-image" />
+      <div class="card-content">
+        <div class="card-year"> May 2020</div>
+        <h3 class="card-title"></h3>
+        <p class="card-desc">Small description for the event.</p>
+        <a href="" class="card-btn">READ MORE</a>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span class="footer-logo">— EVENTS —</span>
+    <span class="footer-text">© 2026 ALL RIGHTS RESERVED.</span>
+  </footer>
+
+</body>
+</html>
